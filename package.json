@@ -4,6 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "format": "prettier --write .",
@@ -28,6 +31,7 @@
   "devDependencies": {
     "oxlint": "^1.95.0",
     "prettier": "^3.10.1",
+    "turbo": "^2.11.13",
     "typescript": "^7.0.2"
   }
 }
